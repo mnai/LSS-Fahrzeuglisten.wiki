@@ -3,24 +3,15 @@ Willkommen im LSS-Fahrzeuglisten Wiki.
 Hier entsteht eine Übersicht über alle Listen und deren jeweiligen Status.
 
 ## Hamburg
-| landesweit | Liste |
-|---|---|
-| Berufsfeuerwehr | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Berufsfeuerwehr_Hamburg.tsv) |
-| Freiwillige Feuerwehr | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Freiwillige_Feuerwehr_Hamburg.tsv) |
-| Rettungsdienst HiOrgs | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Rettungsdienst_HiOrgs_Hamburg.tsv) |
-| SEGs | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/SEGs_Hamburg.tsv)|
-| Wasserrettung | bisher keine Liste (für DLRG)|
-| Polizei |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Polizei_Hamburg.txt)|
-| Bepol, SEK,...  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Bereitschaftspolizei_Hamburg.txt)  |
-| THW | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/THW_Hamburg.tsv)  |
+|  | BF | FF | RDHiO | SEG | WR | Polizei | Bepol, SEK,... | THW |
+|---|---|---|---|---|---|---|---|---|
+| landesweit |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Berufsfeuerwehr_Hamburg.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Freiwillige_Feuerwehr_Hamburg.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Rettungsdienst_HiOrgs_Hamburg.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/SEGs_Hamburg.tsv)| bisher keine Liste (für DLRG)|  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Polizei_Hamburg.txt)| [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/Bereitschaftspolizei_Hamburg.txt)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Hamburg/THW_Hamburg.tsv)  |
 
 
 ## Niedersachsen
-| landesweit | Liste |
-|---|---|
-| Polizei | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/Polizei_Niedersachsen.txt)  |
-| Bepol, SEK,...  |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/BePo%2BSondereinheiten_Niedersachsen.txt) |
-| THW | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/42) |
+|  | Polizei | Bepol, SEK,... | THW | 
+|---|---|---|---|
+| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/Polizei_Niedersachsen.txt)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/BePo%2BSondereinheiten_Niedersachsen.txt) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/42) |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
@@ -40,12 +31,9 @@ Hier entsteht eine Übersicht über alle Listen und deren jeweiligen Status.
 
 ## Schleswig-Holstein
 
-| landesweit | Liste |
-|---|---|
-| Polizei | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schutzpolizei-SH.txt)  |
-| Wasserschutzpolizei | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Wasserschutzpolizei-SH.txt)
-| Bepol, SEK,...  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/66)  |
-| THW | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/67)  |
+|   | Polizei | Wasserschutzpolizei | Bepol, SEK,...  | THW |
+|---|---|---|---|---|
+| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schutzpolizei-SH.txt) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Wasserschutzpolizei-SH.txt) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/66)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/67)  |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
