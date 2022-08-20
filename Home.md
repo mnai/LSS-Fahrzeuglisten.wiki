@@ -42,15 +42,28 @@ Hier entsteht eine Übersicht über alle Listen und deren jeweiligen Status.
 
 | landesweit | Liste |
 |---|---|
-| Polizei |   |
-| Bepol, SEK,...  |   |
-| THW |   |
+| Polizei | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schutzpolizei-SH.txt)  |
+| Wasserschutzpolizei | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Wasserschutzpolizei-SH.txt)
+| Bepol, SEK,...  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/66)  |
+| THW | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/67)  |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Dithmarschen | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/FF_Dithmarschen.csv)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/50)  |   |   |
+| Flensburg |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/65)  |   |   |
+| Lauenburg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/103)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/RD_Lauenburg.tsv)  |   |   |
+| Kiel | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/63)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/63)  |   |   |
+| Lübeck | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/64)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/64)  |   |   |
+| Neumünster | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  |   |
+| Nordfriesland |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/61)  |   |   |
+| Ostholstein | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/137)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/59)  |   |   |
+| Pinneberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/68)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/53)  |   |   |
+| Plön |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/58)  |   |   |
+| Rendsburg-Eckernförde |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/56)  |   |   |
+| Schleswig-Flensburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/FW_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/RD_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/SEG_Schleswig-Flensburg.csv)  |   |
+| Segeberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/54)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/55)  |   |   |
+| Steinburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Steinburg%20(IZ)/FF_Steinburg.tsv)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/51)  |   |   |
+| Stormarn | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/FF_Stormarn.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/RD_Stormarn.tsv)  |   |   |
 
 ## Bremen
 
