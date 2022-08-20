@@ -1,6 +1,4 @@
-Willkommen im LSS-Fahrzeuglisten Wiki.
-
-Hier entsteht eine Übersicht über alle Listen und deren jeweiligen Status.
+Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über alle Listen und deren jeweiligen Status.
 
 ## Hamburg
 |  | BF | FF | RDHiO | SEG | WR | Polizei | Bepol, SEK,... | THW |
@@ -54,29 +52,22 @@ Hier entsteht eine Übersicht über alle Listen und deren jeweiligen Status.
 | Stormarn | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/FF_Stormarn.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/RD_Stormarn.tsv)  |   |   |
 
 ## Bremen
-
-| landesweit | Liste |
-|---|---|
-| Polizei |   |
-| Bepol, SEK,...  |   |
-| THW |   |
-
-| Landkreis  | FW | RD | SEG | WR |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  | BF | FF | RD | SEG | WR | Polizei | Bepol, SEK,... | THW |
+|---|---|---|---|---|---|---|---|---|
+| landesweit |  [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/44) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/45) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/46) |  |  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/48) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/48) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/42)
+### Bremerhaven
+|  | BF+FF | RD+SEG | WR | Polizei | Bepol, SEK,... | THW |
+|---|---|---|---|---|---|---|
+| gemeindeweit |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Bremen/BF%2BFF_Bremerhaven.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Bremen/RD%2BSEG_Bremerhaven.tsv) |  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Bremen/Polizei_Bremerhaven.txt)| siehe Bremen |  [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/42)|
 
 ## Mecklenburg-Vorpommern
 
-| landesweit | Liste |
-|---|---|
-| Polizei |   |
-| Bepol, SEK,...  |   |
-| THW |   |
+|  | Polizei | Bepol, SEK,... | THW | 
+|---|---|---|---|
+| landesweit |  | [Liste (teilweise)](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Polizei_Mecklenburg-Vorpommern.txt) | Liste intern |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| Ludwigslust-Parchim  |   | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Ludwigslust-Parchim%20(LUP)/RD_Ludwigslust-Parchim.tsv)  |   |   |
+| Nordwestmecklenburg |   |  Liste intern |   |   |
+| Schwerin |   | Liste intern  |   |   |
