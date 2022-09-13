@@ -43,7 +43,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 |---|---|---|---|---|
 | Dithmarschen | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/FF_Dithmarschen.csv)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/50)  |   |   |
 | Flensburg |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/65)  |   |   |
-| Lauenburg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/103)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/RD_Lauenburg.tsv)  |   |   |
+| Lauenburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/FF_Lauenburg.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/RD_Lauenburg.tsv)  |   |   |
 | Kiel | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/63)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/63)  |   |   |
 | Lübeck | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/64)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/64)  |   |   |
 | Neumünster | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  |   |
