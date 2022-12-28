@@ -9,7 +9,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 ## Niedersachsen
 |  | Polizei | Bepol, SEK,... | THW | 
 |---|---|---|---|
-| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/Polizei_Niedersachsen.txt)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/BePo%2BSondereinheiten_Niedersachsen.txt) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/42) |
+| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/Polizei_Niedersachsen.txt)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/BePo%2BSondereinheiten_Niedersachsen.txt) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Niedersachsen/THW_Niedersachsen.tsv) |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
