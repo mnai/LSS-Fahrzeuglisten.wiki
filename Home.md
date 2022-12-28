@@ -49,7 +49,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 | Neumünster | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Neum%C3%BCnster%20(NMS)/BF%2BFF%2BRD%2BSEG_Neum%C3%BCnster.tsv)  |   |
 | Nordfriesland |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/61)  |   |   |
 | Ostholstein | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/137)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/59)  |   |   |
-| Pinneberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/68)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/53)  |   |   |
+| Pinneberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/68)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Pinneberg%20(PI)/RD_Pinneberg.tsv)  |   |   |
 | Plön |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/58)  |   |   |
 | Rendsburg-Eckernförde |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/56)  |   |   |
 | Schleswig-Flensburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/FW_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/RD_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/SEG_Schleswig-Flensburg.csv)  |   |
@@ -75,5 +75,5 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
 | Ludwigslust-Parchim  |   | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Ludwigslust-Parchim%20(LUP)/RD_Ludwigslust-Parchim.tsv)  |   |   |
-| Nordwestmecklenburg |   |  Liste intern |   |   |
+| Nordwestmecklenburg |   |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Nodwestmecklenburg%20(NWM)/RD_Nordwestmecklenburg.tsv) |   |   |
 | Schwerin |   | Liste intern  |   |   |
