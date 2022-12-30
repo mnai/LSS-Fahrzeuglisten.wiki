@@ -53,7 +53,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 | Plön |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/58)  |   |   |
 | Rendsburg-Eckernförde |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/56)  |   |   |
 | Schleswig-Flensburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/FW_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/RD_Schleswig-Flensburg.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schleswig-Flensburg/SEG_Schleswig-Flensburg.csv)  |   |
-| Segeberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/54)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/55)  |   |   |
+| Segeberg | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/54)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Segeberg%20(SE)/RD%2BSEG%2BWR_Segeberg.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Segeberg%20(SE)/RD%2BSEG%2BWR_Segeberg.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Segeberg%20(SE)/RD%2BSEG%2BWR_Segeberg.tsv)  |
 | Steinburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Steinburg%20(IZ)/FF_Steinburg.tsv)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/51)  |   |   |
 | Stormarn | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/FF_Stormarn.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Stormarn%20(OD)/RD_Stormarn.tsv)  |   |   |
 
