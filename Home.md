@@ -41,7 +41,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
-| Dithmarschen | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/FF_Dithmarschen.csv)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/50)  |   |   |
+| Dithmarschen | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/FF_Dithmarschen.csv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/RD%2BSEG%2BWR_Dithmarschen.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/RD%2BSEG%2BWR_Dithmarschen.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Dithmarschen%20(HEI)/RD%2BSEG%2BWR_Dithmarschen.tsv) |
 | Flensburg |   | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/65)  |   |   |
 | Lauenburg | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/FF_Lauenburg.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Lauenburg%20(RZ)/RD_Lauenburg.tsv)  |   |   |
 | Kiel | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Kiel%20(KI)/BF%2BFF%2BRD_Kiel.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Kiel%20(KI)/BF%2BFF%2BRD_Kiel.tsv)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Kiel%20(KI)/SEG%2BWR_Kiel.tsv) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Kiel%20(KI)/SEG%2BWR_Kiel.tsv) |
