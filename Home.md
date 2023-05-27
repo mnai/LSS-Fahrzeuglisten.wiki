@@ -37,7 +37,7 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 
 |   | Polizei | Wasserschutzpolizei | Bepol, SEK,...  | THW |
 |---|---|---|---|---|
-| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schutzpolizei-SH.txt) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Wasserschutzpolizei-SH.txt) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/66)  | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/67)  |
+| landesweit | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Schutzpolizei-SH.txt) | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/Wasserschutzpolizei-SH.txt) | [Issue](https://github.com/mnai/LSS-Fahrzeuglisten/issues/66)  | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Schleswig-Holstein/THW_Schleswig-Holstein.tsv)  |
 
 | Landkreis  | FW | RD | SEG | WR |
 |---|---|---|---|---|
