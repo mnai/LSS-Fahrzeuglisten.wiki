@@ -76,4 +76,4 @@ Willkommen im LSS-Fahrzeuglisten Wiki. Hier findest du eine Übersicht über all
 | Landkreis Rostock |  |[Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Landkreis%20Rostock%20(LRO)/RD_Landkreis-Rostock.tsv)  |  |  |
 | Ludwigslust-Parchim  |   | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Ludwigslust-Parchim%20(LUP)/RD_Ludwigslust-Parchim.tsv)  |   |   |
 | Nordwestmecklenburg |   |  [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Nodwestmecklenburg%20(NWM)/RD_Nordwestmecklenburg.tsv) |   |   |
-| Schwerin |   | https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Schwerin%20(SN)/RD_Schwerin.tsv  |   |   |
+| Schwerin |   | [Liste](https://github.com/mnai/LSS-Fahrzeuglisten/blob/main/Mecklenburg-Vorpommern/Schwerin%20(SN)/RD_Schwerin.tsv)  |   |   |
